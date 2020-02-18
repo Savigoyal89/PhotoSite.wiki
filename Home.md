@@ -5,5 +5,8 @@ This is a simple photo sharing Web site created on Rails. The website displays p
 
 ## Demonstration
 
+##Issues  
+None at this time
+
 
 
