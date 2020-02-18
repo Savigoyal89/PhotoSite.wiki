@@ -9,6 +9,8 @@ This url(user/index) will display list of all users and their detailed informati
 <img width="1259" alt="Screen Shot 2020-02-17 at 8 24 43 PM" src="https://user-images.githubusercontent.com/31697090/74770514-3ee88880-5241-11ea-8bb3-345d4ece97a9.png">
 
 This url(photo/index/id) will display the photos of the user of which the id is provided and also we can see the comments posted on these photos and if we click on the viewer who posted the photo, we can redirected to his profile.
+<img width="1272" alt="Screen Shot 2020-02-17 at 8 27 47 PM" src="https://user-images.githubusercontent.com/31697090/74771161-802d6800-5242-11ea-973f-e8032e7a59ab.png">
+<img width="1268" alt="Screen Shot 2020-02-18 at 11 21 49 AM" src="https://user-images.githubusercontent.com/31697090/74771209-90ddde00-5242-11ea-9316-01e3b3f12181.png">
 
 ## Issues  
 None at this time
