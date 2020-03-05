@@ -10,3 +10,5 @@ In this project I have created EC2 instance on Amazon with a later version of Ub
 # Demonstration of Application working
 ## SHOW A SEPERATE SCREEN SHOT FOR each new screen a user sees in using your application on the EC2 deployment featuring YOUR personal Docker Container in YOUR AWS account
 <img width="1280" alt="Screen Shot 2020-03-04 at 10 41 40 PM" src="https://user-images.githubusercontent.com/31697090/75955012-e7196680-5e69-11ea-92c0-38904bd77e65.png">
+
+<img width="1280" alt="Screen Shot 2020-03-04 at 10 42 24 PM" src="https://user-images.githubusercontent.com/31697090/75955261-555e2900-5e6a-11ea-9b7f-3b639034b5cd.png">
