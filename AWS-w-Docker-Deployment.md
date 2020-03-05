@@ -23,3 +23,11 @@ In this project I have created EC2 instance on Amazon with a later version of Ub
 <img width="1280" alt="Screen Shot 2020-03-04 at 8 32 11 PM" src="https://user-images.githubusercontent.com/31697090/75955427-a66e1d00-5e6a-11ea-9b13-cbab85752b20.png">
 
 <img width="1280" alt="Screen Shot 2020-03-04 at 8 32 29 PM" src="https://user-images.githubusercontent.com/31697090/75955439-a9690d80-5e6a-11ea-8b10-0e36579a0dc2.png">
+
+## SHOW A SEPARATE SCREEN SHOT(s) showing the usage inside the Amazon AWS console
+
+<img width="1280" alt="Screen Shot 2020-03-04 at 10 35 57 PM" src="https://user-images.githubusercontent.com/31697090/75956196-395b8700-5e6c-11ea-86e1-a852ca8a9f79.png">
+
+<img width="1280" alt="Screen Shot 2020-03-04 at 10 36 11 PM" src="https://user-images.githubusercontent.com/31697090/75956207-3eb8d180-5e6c-11ea-956c-ddefdbd6b7db.png">
+
+<img width="1280" alt="Screen Shot 2020-03-04 at 11 00 36 PM" src="https://user-images.githubusercontent.com/31697090/75956226-47a9a300-5e6c-11ea-9ea6-6fe420d54a3d.png">
