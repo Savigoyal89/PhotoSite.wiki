@@ -7,3 +7,5 @@ In this project I have created EC2 instance on Amazon with a later version of Ub
 1. Once the docker got installed I deployed Photosite inside a Docker container containing its dependencies. Defining dependencies is done using a file called Dockerfile.
 1. Then generated the Rails skeleton app using docker-compose and docker image got built.
 
+# Demonstration of Application working
+## SHOW A SEPERATE SCREEN SHOT FOR each new screen a user sees in using your application on the EC2 deployment featuring YOUR personal Docker Container in YOUR AWS account (not a group mates) --everything is individual work except figuring out how to make a container (you make your own do not share a container)
