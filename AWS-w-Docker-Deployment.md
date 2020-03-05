@@ -34,14 +34,12 @@ https://www.youtube.com/watch?v=4RSzkCUSXmA
 
 <img width="1280" alt="Screen Shot 2020-03-04 at 11 00 36 PM" src="https://user-images.githubusercontent.com/31697090/75956226-47a9a300-5e6c-11ea-9ea6-6fe420d54a3d.png">
 
-# Discussion of anything NOT working.
+## Everything is working.
 Everything is implemented
 
-# YouTube URL: 
+## YouTube URL: 
 https://www.youtube.com/watch?v=4RSzkCUSXmA
 
-# Special ISSUE 1
-## what happens when an instance stops running
+## Special ISSUE 1: what happens when an instance stops running?
 
-# Special ISSUE 2
-## what happens when you reboot an instance and what can you do
+## Special ISSUE 2: what happens when you reboot an instance and what can you do
