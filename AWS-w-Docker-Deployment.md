@@ -42,4 +42,7 @@ https://www.youtube.com/watch?v=4RSzkCUSXmA
 
 ## Special ISSUE 1: what happens when an instance stops running?
 
-## Special ISSUE 2: what happens when you reboot an instance and what can you do
+## Special ISSUE 2: what happens when you reboot an instance and what can you do?
+
+Rebooting an instance is like rebooting a PC. The hard disk isn't affected. You don't return to the image's original state, but the contents of the hard disks are those before the reboot.
+Rebooting isn't associated with billing. Billing starts when you instantiate an image and stops when you terminate it. Rebooting in between hasn't any effect
