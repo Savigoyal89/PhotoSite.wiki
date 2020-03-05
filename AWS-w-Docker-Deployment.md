@@ -1,4 +1,4 @@
-#Intro and Purpose
+# Intro and Purpose
 ## Describe your Project:
 In this project I have created EC2 instance on Amazon with a later version of Ubuntu pre-defined AMI. Then installed Ruby on Rails onto this instance. After this I have deployed my project R1 rails project PhotoSite on it. Once this part is done. I have installed Docker software on ec2, then deployed Project R1 into this Docker Container and created the image of the Project
 ## Discuss how your group discovered how to create a Docker Container and show how it was made
